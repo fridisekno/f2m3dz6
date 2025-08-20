@@ -1,0 +1,28 @@
+ .margin {
+      margin: 40px;
+      border: 10px solid red;
+      width: 966px;
+      height: 380xpx;
+      top: 193px;
+      left: 220px
+    }
+    .border {
+      border: 5px solid black;
+      padding: 30px;
+      background-color: turquoise;
+      width: 896px;
+      height: 350px;
+      top: 200px;
+      left: 272px;
+      gap: 30ex;
+      color: aliceblue;
+    }
+    .content {
+      background-color: black;
+      padding: 20px;
+
+    }
+   .content2{
+    width: 896px;
+    height: 259px;
+   }
